@@ -1,0 +1,7 @@
+{
+  "name": "M3 Metro Navigator",
+  "description": "Interactive navigation map for the M3 Metro Line project featuring station details, status tracking, and Waze integration.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
